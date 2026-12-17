@@ -10,5 +10,6 @@ Developed by [@ravindu644](https://github.com/ravindu644).
 
 Got the idea from [phhusson](https://github.com/phhusson), [Johx22](https://github.com/Johx22), [ratcoded](https://github.com/ratcoded).
 
-Modded by Me [@Benana]([https://github.com/jackbannanaw-a11y]).
+Modded by Me [benana](https://github.com/jackbannanaw-a11y)
+
 
